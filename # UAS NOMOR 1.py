@@ -1,0 +1,11 @@
+# UAS NOMOR 1
+nama=input('masukkan nama   : ')
+usia=input('masukkan usia   : ')
+alamat=input('masukkan alamat: ')
+hobi=input('masukkan hobi   : ')
+print('\n ==== BIODATA PENGGUNA ====')
+print (f'nama   : {nama}')
+print (f'usia   : {usia} tahun')
+print (f'alamat : {alamat}')
+print (f'hobi   : {hobi}')
+print ('=============================')
